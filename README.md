@@ -143,3 +143,9 @@ Cybersecurity & Technology Enthusiast
 `ACCESS GRANTED // KEEP LEARNING // KEEP BUILDING`
 
 </div>
+
+<div align="center">
+  <img src="./spider.gif" width="250" alt="Green running spider">
+</div>
+
+
