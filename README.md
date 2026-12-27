@@ -81,7 +81,25 @@ Cybersecurity & Technology Enthusiast
 </div>
 <!-- END TECH ARSENAL -->
 
----
+
+<!-- 03 // CURRENTLY LEARNING -->
+
+<h2 align="center">⚡ 03 // CURRENTLY LEARNING</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PYTHON-LEARNING-00ff66?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/CYBERSECURITY-EXPLORING-00ff66?style=for-the-badge&labelColor=050505"/>
+
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-BUILDING-00ff66?style=for-the-badge&labelColor=050505"/>
+
+<img src="https://img.shields.io/badge/PROBLEM_SOLVING-IMPROVING-00ff66?style=for-the-badge&labelColor=050505"/>
+
+</div>
+
+<!-- END CURRENTLY LEARNING -->
+
+
 
 ## `03 // GITHUB STATISTICS`
 
