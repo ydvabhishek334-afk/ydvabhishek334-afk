@@ -70,3 +70,11 @@ Never stop learning."
 **ACCESS GRANTED ✓**
 
 </div>
+
+<hr/>
+
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ydvabhishek334-afk/ydvabhishek334-afk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</div>
