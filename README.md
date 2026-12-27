@@ -1,76 +1,100 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=650&lines=SYSTEM+ONLINE;WELCOME+TO+SHADOW_SEC;Think+like+a+hacker.+Build+like+an+engineer." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:001a0a,50:003b1c,100:00ff66&height=180&section=header&text=SHADOW_SEC&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=CYBER%20SPACE%20%7C%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=60&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=900&color=00FF66&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE...;WELCOME+TO+MY+DIGITAL+WORLD;CYBERSECURITY+%7C+PROGRAMMING;BUILDING+SOMETHING+DIFFERENT..." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/IDENTITY-SHADOW_SEC-00ff66?style=for-the-badge&labelColor=050505" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING-00ff66?style=for-the-badge&labelColor=050505" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00ff66?style=for-the-badge&logo=hackthebox&logoColor=00ff66&labelColor=050505" />
+<img src="https://img.shields.io/badge/MODE-LEARNING-00ff66?style=for-the-badge&labelColor=050505" />
 
 </div>
 
 ---
 
-## 01 // WHOAMI
+<table>
+<tr>
+<td width="55%" valign="top">
 
-bash
-┌──(shadow㉿system)-[~]
-└─$ whoami
+## `01 // WHOAMI`
 
-SHADOW_SEC
+### Hey, I'm Abhishek 👋
 
+**SHADOW_SEC**
 
-*Hello, I'm Abhishek.*
+Cybersecurity & Technology Enthusiast
 
-Developer in Progress | Cybersecurity Enthusiast | Technology Explorer
+- Exploring the world of cybersecurity.
+- Learning programming and web development.
+- Interested in Linux and technology.
+- Building digital projects.
+- Always curious about how things work.
 
 > Think like a hacker. Build like an engineer. Never stop learning.
 
----
+</td>
+<td width="45%" align="center" valign="middle">
 
-## 02 // ABOUT ME
+<img src="https://img.shields.io/badge/SHADOW-SEC-00ff66?style=for-the-badge&labelColor=050505" />
 
-yaml
-Name: Abhishek
-Alias: SHADOW_SEC
-Role: Developer in Progress
-Interests:
-  - Cybersecurity
-  - Programming
-  - Linux
-  - Technology
-Currently_Learning:
-  - Web Development
-  - Programming
-  - Cybersecurity
-Mindset: Always Learning
+<br/><br/>
 
+```text
+┌─────────────────────────┐
+│  USER : SHADOW_SEC      │
+│  MODE : DEVELOPER       │
+│  MIND : CURIOUS         │
+│  GOAL : KEEP BUILDING   │
+│  STATUS: ACTIVE         │
+└─────────────────────────┘
+```
 
----
-
-## 03 // TECH ARSENAL
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode&theme=dark" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 04 // GITHUB STATISTICS
+## `02 // TECH ARSENAL`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ydvabhishek334-afk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode&theme=dark" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ydvabhishek334-afk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505" />
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CYBERSECURITY-INTEREST-00ff66?style=flat-square&labelColor=050505" />
+<img src="https://img.shields.io/badge/PROGRAMMING-LEARNING-00ff66?style=flat-square&labelColor=050505" />
 
 </div>
 
 ---
 
-## 05 // CONTRIBUTION ACTIVITY
+## `03 // GITHUB STATISTICS`
 
 <div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ydvabhishek334-afk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00ff66&icon_color=00ff66" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ydvabhishek334-afk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00ff66" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ydvabhishek334-afk&theme=dark&hide_border=true&background=050505&ring=00ff66&fire=00ff66&currStreakLabel=00ff66" />
+
+</div>
+
+---
+
+## `04 // CONTRIBUTION ACTIVITY`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ydvabhishek334-afk&bg_color=050505&color=00ff66&line=00ff66&point=ffffff&area=true&hide_border=true" width="100%" />
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/ydvabhishek334-afk/ydvabhishek334-afk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
@@ -78,13 +102,33 @@ Mindset: Always Learning
 
 ---
 
-## 06 // CONNECT
+## `05 // PROJECT ZONE`
+
+<div align="center">
+
+<a href="https://github.com/ydvabhishek334-afk?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-00ff66?style=for-the-badge&logo=github&logoColor=white&labelColor=050505" />
+</a>
+
+<br/><br/>
+
+*Ideas become projects. Projects become experience.*
+
+</div>
+
+---
+
+## `06 // CONNECT WITH ME`
 
 <div align="center">
 
 <a href="https://github.com/ydvabhishek334-afk">
-  <img src="https://img.shields.io/badge/GitHub-SHADOW_SEC-00ff66?style=for-the-badge&logo=github&logoColor=white&labelColor=050505" />
+<img src="https://img.shields.io/badge/GITHUB-SHADOW__SEC-00ff66?style=for-the-badge&logo=github&logoColor=white&labelColor=050505" />
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ydvabhishek334-afk&label=PROFILE+VISITORS&color=00ff66&style=flat-square" />
 
 </div>
 
@@ -92,14 +136,10 @@ Mindset: Always Learning
 
 <div align="center">
 
-text
-[ ACCESS GRANTED ]
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,50:003b1c,100:001a0a&height=100&section=footer" />
 
-SYSTEM STATUS : ONLINE
-MINDSET       : UNLIMITED
-MISSION       : KEEP BUILDING
+**`[ SYSTEM STATUS: ONLINE ]`**
 
-
-<img src="https://img.shields.io/badge/POWERED_BY-CURIOSITY-00ff66?style=flat-square&labelColor=050505" />
+`ACCESS GRANTED // KEEP LEARNING // KEEP BUILDING`
 
 </div>
