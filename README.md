@@ -105,6 +105,35 @@ Cybersecurity & Technology Enthusiast
 <!-- END CONNECT WITH ME -->
 
 
+<!-- 06 // HACKER TERMINAL -->
+
+<h2 align="center">💀 06 // SYSTEM TERMINAL</h2>
+
+<div align="center">
+
+```bash
+┌──[SHADOW_SEC@GITHUB]
+│
+├─$ whoami
+│  Developer | Tech Enthusiast
+│
+├─$ mission
+│  Learn. Build. Break. Improve.
+│
+├─$ interests
+│  Cybersecurity | Programming | AI
+│
+├─$ current_status
+│  [ ONLINE ]
+│
+└─$ echo "NEVER STOP LEARNING"
+   NEVER STOP LEARNING
+```
+
+</div>
+
+<!-- END HACKER TERMINAL -->
+
 
 
 <!-- 03 // CURRENTLY LEARNING -->
