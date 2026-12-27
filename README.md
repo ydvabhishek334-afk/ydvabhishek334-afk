@@ -1,157 +1,96 @@
 
 <div align="center">
 
-# `> SYSTEM ONLINE_`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a0d,50:003b20,100:00ff66&height=200&section=header&text=SYSTEM%20ONLINE&fontSize=45&fontColor=00ff66&animation=fadeIn&fontAlignY=38&desc=WELCOME%20TO%20MY%20DIGITAL%20WORLD&descAlignY=60&descSize=15" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Abhishek+%F0%9F%91%8B;Developer+%7C+Tech+Enthusiast;Exploring+Cybersecurity;Building+Something+Different..." />
+# `> WHOAMI`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=120&section=header"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Developer+in+Progress;Technology+Explorer;Building+Something+Different" />
 
-### `> WHOAMI`
+**Abhishek | Developer • Cybersecurity Enthusiast**
+
+*"Think like a hacker. Build like an engineer. Never stop learning."*
+
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff66)](https://github.com/ydvabhishek334-afk)
+[![Profile Views](https://komarev.com/ghpvc/?username=ydvabhishek334-afk&color=00ff66&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/ydvabhishek334-afk)
 
 </div>
 
-```bash
-USER       : Abhishek
-LOCATION   : Nepal 🇳🇵
-ROLE       : Developer & Cybersecurity Learner
-MINDSET    : Learn | Build | Explore
-STATUS     : Always Learning...
-```
-
 ---
 
-### `> ABOUT_ME`
+## `01 // ABOUT ME`
 
-- 💻 Interested in Programming and Technology.
-- 🔐 Exploring Cybersecurity.
-- 🤖 Interested in Artificial Intelligence.
-- 🚀 Building real-world projects.
-- 🧠 Learning something new every day.
+```bash
+┌──(abhishek㉿system)-[~]
+└─$ cat about.txt
 
-### `> TECH_STACK`
+> Name       : Abhishek
+> Role       : Developer in Progress
+> Interest   : Cybersecurity & Technology
+> Learning   : Programming, Linux & Security
+> Building   : Digital Projects
+> Mindset    : Curiosity > Everything
+> Status     : Always Learning...
+```
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
-</p>
+## `02 // TECH ARSENAL`
 
-### `> FEATURED_PROJECTS`
+<div align="center">
 
-| Project | Description |
-|---|---|
-| 🍽️ TableTap | Digital restaurant ordering system |
-| 🤖 AI Project | Exploring conversational AI |
+**Programming & Development**
 
-### `> GITHUB_STATS`
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=dark" />
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ydvabhishek334-afk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ydvabhishek334-afk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" width="48%" />
-</p>
+**Tools & Platforms**
 
-### `> CONNECT_WITH_ME`
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&theme=dark" />
 
-<p align="center">
-<a href="https://github.com/ydvabhishek334-afk">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41" />
-</a>
-</p>
+</div>
+
+## `03 // FEATURED PROJECTS`
+
+### 🍽️ TableTap
+QR-based digital restaurant menu and ordering system.
+
+- HTML, CSS, JavaScript
+- Supabase backend
+- Customer QR ordering
+
+[Live Demo](https://chic-torte-6eba48.netlify.app/)
+
+## `04 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ydvabhishek334-afk&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ydvabhishek334-afk&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505"/>
+
+</div>
+
+## `05 // CONTRIBUTION ACTIVITY`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ydvabhishek334-afk/ydvabhishek334-afk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
 
 ---
 
 <div align="center">
 
 ```text
-"Think like a hacker.
-Build like an engineer.
-Never stop learning."
+[ SYSTEM MESSAGE ]
+
+ACCESS GRANTED.
+KEEP BUILDING.
+KEEP EXPLORING.
+NEVER STOP LEARNING.
+
+[ END OF TRANSMISSION ]
 ```
 
-**ACCESS GRANTED ✓**
-
-</div>
-
-<hr/>
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ydvabhishek334-afk/ydvabhishek334-afk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</div>
-
-
-## 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ydvabhishek334-afk&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ydvabhishek334-afk&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ydvabhishek334-afk&theme=tokyonight&hide_border=true" />
-
-</div>
-
-
-<h2 align="center">⚡ TECH STACK & TOOLS</h2>
-
-<div align="center">
-
-### 💻 Programming & Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
-
-### 🛠️ Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-
-### 🔐 Cybersecurity
-
-<img src="https://skillicons.dev/icons?i=kali,bash" />
-
-</div>
-
-<p align="center">
-  <i>Always Learning. Always Building. Always Exploring.</i>
-</p>
-
-
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-<h3 align="center">🍽️ TableTap</h3>
-
-<div align="center">
-A QR-based digital restaurant menu and ordering system.
-
-*Tech:* HTML, CSS, JavaScript, Supabase
-
-<a href="https://chic-torte-6eba48.netlify.app/">
-Live Demo
-</a>
-
-</div>
-</td>
-<td width="50%">
-
-<h3 align="center">🔐 Cybersecurity Journey</h3>
-
-<div align="center">
-Learning cybersecurity, programming and ethical hacking.
-
-*Focus:* Linux, Python, Networking
-
-More projects coming soon.
-
-</div>
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff66,50:003b20,100:001a0d&height=100&section=footer"/>
 
 </div>
