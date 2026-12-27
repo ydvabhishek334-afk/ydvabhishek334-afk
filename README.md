@@ -100,6 +100,43 @@ Cybersecurity & Technology Enthusiast
 <!-- END CURRENTLY LEARNING -->
 
 
+<!-- 04 // FEATURED PROJECTS -->
+
+<h2 align="center">⚡ 04 // FEATURED PROJECTS</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🍽️ TableTap
+
+QR-Based Restaurant Ordering System
+
+`HTML` `CSS` `JavaScript` `Supabase`
+
+[View Project](YOUR_TABLETAP_REPO_LINK)
+
+</td>
+<td width="50%" align="center">
+
+### 🤖 AI Companion
+
+Multilingual Funny AI Assistant
+
+`AI` `Python` `Android`
+
+Coming Soon...
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- END FEATURED PROJECTS -->
+
 
 ## `03 // GITHUB STATISTICS`
 
