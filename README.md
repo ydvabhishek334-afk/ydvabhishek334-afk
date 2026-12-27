@@ -78,3 +78,19 @@ Never stop learning."
 <div align="center">
   <img src="https://raw.githubusercontent.com/ydvabhishek334-afk/ydvabhishek334-afk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
+
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ydvabhishek334-afk&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ydvabhishek334-afk&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ydvabhishek334-afk&theme=tokyonight&hide_border=true" />
+
+</div>
+
+
+
