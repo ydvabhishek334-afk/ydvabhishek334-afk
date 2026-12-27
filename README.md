@@ -115,3 +115,43 @@ Never stop learning."
   <i>Always Learning. Always Building. Always Exploring.</i>
 </p>
 
+
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+<h3 align="center">🍽️ TableTap</h3>
+
+<div align="center">
+A QR-based digital restaurant menu and ordering system.
+
+*Tech:* HTML, CSS, JavaScript, Supabase
+
+<a href="https://chic-torte-6eba48.netlify.app/">
+Live Demo
+</a>
+
+</div>
+</td>
+<td width="50%">
+
+<h3 align="center">🔐 Cybersecurity Journey</h3>
+
+<div align="center">
+Learning cybersecurity, programming and ethical hacking.
+
+*Focus:* Linux, Python, Networking
+
+More projects coming soon.
+
+</div>
+</td>
+</tr>
+</table>
+
+</div>
