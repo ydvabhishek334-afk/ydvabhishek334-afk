@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:001a0a,50:003b1c,100:00ff66&height=180&section=header&text=SHADOW_SEC&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=CYBER%20SPACE%20%7C%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=60&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=900&color=00FF66&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE...;WELCOME+TO+MY+DIGITAL+WORLD;CYBERSECURITY+%7C+PROGRAMMING;BUILDING+SOMETHING+DIFFERENT..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=900&color=00FF66&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE...;HELLO;WELCOME+TO+MY+DIGITAL+WORLD;CYBERSECURITY+%7C+PROGRAMMING;BUILDING+SOMETHING+DIFFERENT..." />
 
 <br/>
 
