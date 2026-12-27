@@ -57,18 +57,29 @@ Cybersecurity & Technology Enthusiast
 
 ---
 
-## `02 // TECH ARSENAL`
+
+<!-- ⚡ TECH ARSENAL -->
+<h2 align="center">⚡ 02 // TECH ARSENAL</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,java,bash,powershell&theme=dark" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/CYBERSECURITY-INTEREST-00ff66?style=flat-square&labelColor=050505" />
 <img src="https://img.shields.io/badge/PROGRAMMING-LEARNING-00ff66?style=flat-square&labelColor=050505" />
 
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=vscode,github,git,linux,windows,postman,docker&theme=dark" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=supabase,firebase,netlify,mysql&theme=dark" />
+
 </div>
+<!-- END TECH ARSENAL -->
 
 ---
 
