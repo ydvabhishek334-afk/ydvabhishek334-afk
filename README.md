@@ -93,4 +93,25 @@ Never stop learning."
 </div>
 
 
+<h2 align="center">⚡ TECH STACK & TOOLS</h2>
+
+<div align="center">
+
+### 💻 Programming & Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
+
+### 🛠️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+
+### 🔐 Cybersecurity
+
+<img src="https://skillicons.dev/icons?i=kali,bash" />
+
+</div>
+
+<p align="center">
+  <i>Always Learning. Always Building. Always Exploring.</i>
+</p>
 
