@@ -82,6 +82,31 @@ Cybersecurity & Technology Enthusiast
 <!-- END TECH ARSENAL -->
 
 
+<!-- 05 // CONNECT WITH ME -->
+
+<h2 align="center">🌐 05 // CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/ydvabhishek334-afk">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff66"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff66"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00ff66"/>
+</a>
+
+</div>
+
+<!-- END CONNECT WITH ME -->
+
+
+
+
 <!-- 03 // CURRENTLY LEARNING -->
 
 <h2 align="center">⚡ 03 // CURRENTLY LEARNING</h2>
